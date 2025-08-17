@@ -13,13 +13,13 @@ A web application to track music listening habits and provide statistics on top 
 ## Development Phases
 
 ### Phase 1: Project Setup & Foundation ✅
-- [ ] Initialize Next.js project with TypeScript
-- [ ] Set up Tailwind CSS v4
-- [ ] Configure ESLint 9
-- [ ] Set up shadcn/ui components
-- [ ] Initialize Git repository
-- [ ] Create basic project structure
-- [ ] Set up pnpm workspace
+- [x] Initialize Next.js project with TypeScript
+- [x] Set up Tailwind CSS v4
+- [x] Configure ESLint 9
+- [x] Set up shadcn/ui components
+- [x] Initialize Git repository
+- [x] Create basic project structure
+- [x] Set up pnpm workspace
 
 ### Phase 2: Database & Backend Foundation
 - [ ] Set up PostgreSQL database
